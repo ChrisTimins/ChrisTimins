@@ -1,4 +1,4 @@
-### Hi, I'm Chris
+### Hi, I'm Chris 👋
 
 Creative strategist who builds the AI. I make ads for Meta and the systems that make them faster: briefs, AI image and video pipelines, review checks.
 
